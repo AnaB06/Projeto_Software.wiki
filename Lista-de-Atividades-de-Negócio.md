@@ -1,12 +1,20 @@
 CLIENTE:
-	Cadastro do cliente, solicitando nome completo, CPF, endereço e informações de contato.
-	Escolha quais tipos de itens deseja alugar ou doar, preenchendo um formulário detalhado sobre as especificações do item.
-	No caso de doação, seleciona a opção entre ir até o estabelecimento mais próximo para realizar a doação, ou solicitar que uma equipe venha retirar o item em sua localização.
-	 No caso de aluguel, informa sobre o tipo de produto, agendamento e média de preço.
-	Solicitação de alterações no pedido de aluguel ou cancelamento.
-	Realiza o pagamento conforme as especificações do estabelecimento. 
-	Atualizações das informações pessoais do usuário.
-	Avaliação dos estabelecimentos já frequentados pelo cliente. 
+
+-> Cadastro do cliente, solicitando nome completo, CPF, endereço e informações de contato.
+
+-> Escolha quais tipos de itens deseja alugar ou doar, preenchendo um formulário detalhado sobre as especificações do item.
+
+-> No caso de doação, seleciona a opção entre ir até o estabelecimento mais próximo para realizar a doação, ou solicitar que uma equipe venha retirar o item em sua localização.
+
+-> No caso de aluguel, informa sobre o tipo de produto, agendamento e média de preço.
+
+-> Solicitação de alterações no pedido de aluguel ou cancelamento.
+
+-> Realiza o pagamento conforme as especificações do estabelecimento. 
+
+-> Atualizações das informações pessoais do usuário.
+
+-> Avaliação dos estabelecimentos já frequentados pelo cliente. 
 
 
 SOFTWARE:
