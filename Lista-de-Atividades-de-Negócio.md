@@ -10,13 +10,13 @@ CLIENTE:
 
 
 SOFTWARE:
-	Através de um menu, será exibida uma lista contendo itens variando entre roupas, eletrônicos, móveis e livros.
-	Fornece ou requisita informações sobre o estado de conservação do item.
-	No caso de doação, serão requisitadas informações sobre o tipo de item que o usuário deseja doar e seu estado material.
-	No caso de aluguel, será fornecida ao cliente uma lista contendo estabelecimentos, na proximidade da localização do usuário, que especificam o preço do produto desejado a ser alugado.
-	Atualizações das informações do estabelecimento.
-	Avaliações do estabelecimento em relação a clientes que já realizaram negócios.
-	Mantimento de múltiplos processos de aluguel com o mesmo estabelecimento.  
-	Sistema de avaliações feitas por usuários para auxiliar na melhoria das experiências de doação e aluguel. 
-	Sistema de pontos de fidelidade de aluguel para usuários ativos na plataforma, oferecendo descontos futuros.
-	Medidas de segurança visando proteger a privacidade dos clientes e garantir transações seguras.
+-> Através de um menu, será exibida uma lista contendo itens variando entre roupas, eletrônicos, móveis e livros.
+-> Fornece ou requisita informações sobre o estado de conservação do item.
+-> No caso de doação, serão requisitadas informações sobre o tipo de item que o usuário deseja doar e seu estado material.
+-> No caso de aluguel, será fornecida ao cliente uma lista contendo estabelecimentos, na proximidade da localização do usuário, que especificam o preço do produto desejado a ser alugado.
+-> Atualizações das informações do estabelecimento.
+-> Avaliações do estabelecimento em relação a clientes que já realizaram negócios.
+-> Mantimento de múltiplos processos de aluguel com o mesmo estabelecimento.  
+-> Sistema de avaliações feitas por usuários para auxiliar na melhoria das experiências de doação e aluguel. 
+-> Sistema de pontos de fidelidade de aluguel para usuários ativos na plataforma, oferecendo descontos futuros.
+-> Medidas de segurança visando proteger a privacidade dos clientes e garantir transações seguras.
