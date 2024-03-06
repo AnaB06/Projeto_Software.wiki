@@ -17,6 +17,7 @@ CLIENTE:
 -> Avaliação dos estabelecimentos já frequentados pelo cliente. 
 
 
+
 SOFTWARE:
 
 -> Através de um menu, será exibida uma lista contendo itens variando entre roupas, eletrônicos, móveis e livros.
