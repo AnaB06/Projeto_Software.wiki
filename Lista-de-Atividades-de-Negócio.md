@@ -38,3 +38,32 @@
 -> Sistema de pontos de fidelidade de aluguel para usuários ativos na plataforma, oferecendo descontos futuros.
 
 -> Medidas de segurança visando proteger a privacidade dos clientes e garantir transações seguras.
+
+# Parceiros:
+-> Cadastro da empresa (aluguel)/instituição (doação), informando o nome, endereço e
+informações de contato e pagamento (em caso de aluguel).
+
+-> Em caso de empresa, apresentar um catálogo de itens disponíveis que será visto pelo
+cliente.
+
+-> Quando o cliente escolher o(s) item(s) que deseja alugar e a empresa receber a
+informação, realizar uma média de preço baseada em quanto tempo o cliente ficará
+com o item alugado.
+
+-> Caso não haja cancelamento ou alteração no pedido, aguarda a confirmação de
+pagamento.
+
+-> Aguarda o cliente para a retirada do produto no estabelecimento.
+
+-> Em caso de instituição, fornecer uma lista de itens aceitáveis para receberem;
+
+-> Ao usuário confirmar que deseja realizar uma doação, a instituição deve verificar o
+modo de retirada do(s) item(s).
+
+-> Se o usuário solicitar que o item seja retirado em sua residência pela instituição, o
+software fornece seu endereço.
+
+-> Caso contrário, a instituição deve aguardar a chegada do usuário com o item.
+
+-> Verificar a qualidade do item, se seu estado de conservação está conforme foi relatado
+pelo cliente; caso não esteja, a doação é cancelada.
