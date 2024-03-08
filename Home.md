@@ -1,3 +1,5 @@
+![share_logo_sem_fundo](https://github.com/AnaB06/Projeto_Software/assets/104024701/bed4240c-426f-45e8-93ae-ffa698105e26)
+
 
 ***
 
