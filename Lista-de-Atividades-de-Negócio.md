@@ -1,3 +1,5 @@
+
+***
 **CLIENTE:**
 
 -> Cadastro do cliente, solicitando nome completo, CPF, endereço e informações de contato.
@@ -17,7 +19,7 @@
 -> Avaliação dos estabelecimentos já frequentados pelo cliente. 
 
 
-**SOFTWARE:**
+\**SOFTWARE:**
 
 -> Através de um menu, será exibida uma lista contendo itens variando entre roupas, eletrônicos, móveis e livros.
 
