@@ -17,7 +17,7 @@
 -> Avaliação dos estabelecimentos já frequentados pelo cliente. 
 
 
-# Software:
+# ShareItUp:
 
 -> Através de um menu, será exibida uma lista contendo itens variando entre roupas, eletrônicos, móveis e livros.
 
