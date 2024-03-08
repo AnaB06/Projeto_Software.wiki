@@ -1,6 +1,4 @@
-
-***
-**CLIENTE:**
+# **CLIENTE:**
 
 -> Cadastro do cliente, solicitando nome completo, CPF, endereço e informações de contato.
 
