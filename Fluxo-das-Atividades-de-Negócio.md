@@ -3,6 +3,7 @@
 
 
 # Processo de Entrega/Retirada
+![Processo_de_Entrega](https://github.com/AnaB06/Projeto_Software/assets/162132631/3fef202f-6d96-4bf8-9486-9f74f94b6c32)
 
 
 # Devolução
