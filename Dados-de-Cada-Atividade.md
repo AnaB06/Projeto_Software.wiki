@@ -271,17 +271,17 @@ Saída: produto é separado e empresa segue o próximo passo.
 
 ### **3 – PARCEIROS:**
 
-**Reajuste de preço conforme prazo estendido:**
+### **Reajuste de preço conforme prazo estendido:**
 
 * Entrada: Pedido do cliente para estender o prazo de devolução;
 * Saída: Processo encerrado.
 
-**Aguarda chegada do cliente no estabelecimento:**
+### **Aguarda chegada do cliente no estabelecimento:**
 
 * Entrada: Aviso sobre final do prazo do aluguel;
 * Saída: Após chegada do cliente no estabelecimento para devolver o item, segue o próximo passo.
 
-**Verificação do estado do item:**
+### **Verificação do estado do item:**
 
 * Entrada: Item devolvido pelo cliente;
 * Saída: Após a conclusão da avaliação, seguir próximo passo.
@@ -297,7 +297,7 @@ Saída: produto é separado e empresa segue o próximo passo.
 * Entrada: Conclusão de que o cliente danificou o item;
 * Saída: Após orçamento da multa, prosseguir para avaliar o cliente no website.
 
-## **Cliente é avaliado negativamente:**
+### **Cliente é avaliado negativamente:**
 
 * Entrada: Multa para o cliente e avaliação negativa;
 * Saída 1: Software recebe a avaliação negativa;
