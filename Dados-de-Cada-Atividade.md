@@ -136,8 +136,8 @@
 
 ### **Há defeitos?:**
 
-Saída 1: caso hajam, cliente comunica a empresa e devolve o produto;
-Saída 2: caso contrário, processo encerrado.
+* Saída 1: caso hajam, cliente comunica a empresa e devolve o produto;
+* Saída 2: caso contrário, processo encerrado.
 
 ### **Comunica a empresa e devolve o produto:**
 
