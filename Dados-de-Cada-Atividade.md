@@ -25,6 +25,12 @@
 
 * Saída: Média de preço.
 
+### **Solicita média de preço:**
+
+* Entrada: Solicita orçamento para determinado aluguel:
+
+* Saída: Aguarda a resposta da empresa.
+
 ### **Agendamento:**
 
 * Entrada: Confirma se há alterações nos pedidos ou cancelamento;
@@ -47,7 +53,7 @@
 
 ### **3 – PARCEIROS:**
 
-* Realiza o cadastro;
+### **Realizar cadastro;**
 
 * Define se é empresa (aluguel) ou instituição (doação);
 
