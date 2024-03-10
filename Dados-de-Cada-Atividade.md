@@ -1,33 +1,39 @@
 # Solicitação de Serviços
 ### **1 – CLIENTE**
 
-* Realiza cadastro;
+### **Realizar cadastro:**
 
-* Escolhe se quer doar ou alugar algum item;
+* Entrada: Adiciona seus dados pessoais;
 
-* Preenche formulário sobre as especificações do item;
+* Saída: Escolhe entre doar ou alugar algum item.
 
-### **Doação:**
+### **Doar:**
 
-* Seleciona se deseja ir até o estabelecimento mais próximo para realizar a doação ou se deseja que uma equipe venha retirar o item em sua localização;
+* Entrada: Pesquisar nas proximidades os centros de doações;
 
-* Agendamento;
+* Saída: Selecionar como deseja realizar a doação.
 
-### **Aluguel:**
+### **Pesquisar local do centro de doações:**
 
-* Especifica o tipo de produto;
+* Entrada: Escolher entre ir ao estabelecimento levar a doação ou esperar uma ir retirar:
 
-* Média de preço;
+* Saída: Agendamento da data.
 
-* Agendamento;
+### **Alugar:**
 
-* Solicitação de alterações nos pedidos ou cancelamento;
+* Entrada: Especifica o tipo de produto;
 
-* Caso não houver solicitação de alteração ou cancelamento, realiza o pagamento (em caso de aluguel) ou confirma a doação;
+* Saída: Média de preço.
 
-* Caso haja solicitação para alterar, o cliente deve especificar as alterações e o software informará a empresa;
+### **Agendamento:**
 
-* Caso haja solicitação para cancelar, o pedido será terminado.
+* Entrada: Confirma se há alterações nos pedidos ou cancelamento;
+
+* Saída caso não houver solicitação de alteração ou cancelamento: realiza o pagamento (em caso de aluguel) ou confirma a doação;
+
+* Saída caso haja solicitação para alterar: o cliente deve especificar as alterações e o software informará a empresa;
+
+* Saída caso haja solicitação para cancelar: o pedido será terminado.
 
 ### **2 – SOFTWARE (ShareItUp):**
 
