@@ -40,9 +40,7 @@
 * Entrada: Cliente realiza o pagamento do aluguel;
 * Saída: Processo encerrado.
 
-***
-# [ SOFTWARE (ShareItUp):](https://github.com/AnaB06/Projeto_Software/wiki/Fluxo-das-Atividades-de-Neg%C3%B3cio#processo-de-entregaretirada)
-***
+### **2 - SOFTWARE (ShareItUp):**
 
 ### **Salva cadastro:**
 
@@ -183,8 +181,8 @@ Saída 2: caso contrário, processo encerrado.
 
 ### **Confirma os dados enviados anteriormente pelo usuário:**
 
-*Entrada: Recebe os dados do pedido enviados pelo usuário;
-*Saída: Envia os dados para a instituição.
+* Entrada: Recebe os dados do pedido enviados pelo usuário;
+* Saída: Envia os dados para a instituição.
 
 ### **3 - EMPRESA/INSTITUIÇÃO:**
 
@@ -225,8 +223,8 @@ Saída 2: caso contrário, processo encerrado.
 
 ### **Separa o produto:**
 
-Entrada: ação acionada caso solicitado processo de aluguel;
-Saída: produto é separado e empresa segue o próximo passo.
+* Entrada: ação acionada caso solicitado processo de aluguel;
+* Saída: produto é separado e empresa segue o próximo passo.
 
 ### **Aguarda a retirada do cliente:**
 
