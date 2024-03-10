@@ -41,6 +41,12 @@
 
 * Saída caso haja solicitação para cancelar: o pedido será terminado.
 
+### **Pagamento:**
+
+* Entrada: Cliente realiza o pagamento do aluguel;
+
+* Saída: Processo encerrado.
+
 ### **2 – SOFTWARE (ShareItUp):**
 
 * Salva e armazena o cadastro do cliente/empresa;
@@ -57,17 +63,33 @@
 
 * Entrada: Registra-se como empresa (aluguel) ou instituição (doação);
 
-* Saída: Cadastro foi salvo e configura o perfil de acordo com cada 
+* Saída: Cadastro foi salvo.
 
-### **Empresa:**
+### **Adiciona Catálogo (empresa):**
 
-* Verifica solicitações de aluguel (fornecidas pelo software);
+* Entrada: Transcreve o catálogo para o site;
 
-* Caso hajam solicitações, retorna as informações de média de preço ao cliente;
+* Saída: Catálogo salvo no perfil da empresa.
 
-* Aguarda confirmação de pagamento pelo cliente caso não haja cancelamento;
+### **Verifica solicitações de aluguel:** 
 
-* Entrega do produto.
+* Entrada: Checa as notificações e verifica se há solicitações de aluguel;
+
+* Saída caso hajam solicitações: retorna as informações com a média de preço ao cliente;
+
+* Saída caso não haja solicitação: processo encerrado.
+
+### **Retorna informação para o cliente:** 
+
+* Entrada: Retorna o orçamento para o cliente de acordo com a peça escolhida;
+
+* Saída: Aguarda confirmação de pagamento pelo cliente caso não haja cancelamento.
+
+### **Entrega do produto:**
+
+* Entrada: Entrega para o cliente o aluguel a ser feito;
+
+* Saída: Processo encerrado.
 
 ### **Instituição:**
 
