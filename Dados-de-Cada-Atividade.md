@@ -5,7 +5,7 @@
 
 * Entrada: Adiciona seus dados pessoais;
 
-* Saída: Escolhe entre doar ou alugar algum item.
+* Saída: Cadastro foi salvo e escolhe entre doar ou alugar algum item.
 
 ### **Doar:**
 
@@ -55,7 +55,9 @@
 
 ### **Realizar cadastro;**
 
-* Define se é empresa (aluguel) ou instituição (doação);
+* Entrada: Registra-se como empresa (aluguel) ou instituição (doação);
+
+* Saída: Cadastro foi salvo e configura o perfil de acordo com cada 
 
 ### **Empresa:**
 
