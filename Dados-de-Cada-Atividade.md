@@ -1,4 +1,6 @@
-# Solicitação de Serviços
+***
+# [ Solicitação de Serviços](https://github.com/AnaB06/Projeto_Software/wiki/Fluxo-das-Atividades-de-Neg%C3%B3cio#solicita%C3%A7%C3%A3o-de-servi%C3%A7os)
+***
 ### **1 – CLIENTE**
 
 ### **Realizar cadastro:**
@@ -38,13 +40,15 @@
 * Entrada: Cliente realiza o pagamento do aluguel;
 * Saída: Processo encerrado.
 
-### **2 – SOFTWARE (ShareItUp):**
+***
+# [ SOFTWARE (ShareItUp):](https://github.com/AnaB06/Projeto_Software/wiki/Fluxo-das-Atividades-de-Neg%C3%B3cio#processo-de-entregaretirada)
+***
 
 ### **Salva cadastro:**
 
 * Entrada 1: Dados cadastro do usuário;
 * Entrada 2: Dados do cadastro da empresa/instituição;
-* Saída: Envia os dados dos cadastros para o banco de dados.
+* Saída 1: Envia os dados dos cadastros para o banco de dados.
 
 ### **Armazena solicitações de aluguel:**
 
@@ -54,7 +58,7 @@
 
 ### **Fornece o endereço da empresa/cliente conforme solicitado:**
 
-* Entrada: Dados de cadastro do cliente/empresa/instituição;
+* Entrada 1: Dados de cadastro do cliente/empresa/instituição;
 * Saída 1: Fornece o endereço do estabelecimento mais próximo do cliente;
 * Saída 2: Fornece o endereço do cliente para a instituição;
 * Saída 3: Processo encerrado.
@@ -62,8 +66,8 @@
 ### **Alterar:**
 
 * Entrada 1: Pedido de alterar a solicitação;
-* Entrada 2: Alterações solicitadas pelo cliente;
-* Saída: Retorna para a opção de alterar o pedido:
+* Entrada2: Alterações solicitadas pelo cliente;
+* Saída1: Retorna para a opção de alterar o pedido:
 
 ### **Cancelar:**
 
@@ -114,8 +118,11 @@
 * Entrada: Aguardar até o cliente chegar com as doações;
 * Saída: Doação realizada.
 
+***
 
-# Processo de Entrega/Retirada 
+# [ Processo de Entrega/Retirada](https://github.com/AnaB06/Projeto_Software/wiki/Fluxo-das-Atividades-de-Neg%C3%B3cio#processo-de-entregaretirada)
+
+***
 
 ### **1 – CLIENTE:**
 
@@ -158,8 +165,8 @@ Saída 2: caso contrário, processo encerrado.
 ### **Doação está condizente com o relatado?:**
 
 * Entradas: Conclusão após verificação da qualidade do item;
-* Saída 1: Caso o item não esteja condizente com o que foi relatado pelo cliente, doação cancelada;
-* Saída 2: Caso contrário, processo encerrado.
+* Saída1: Caso o item não esteja condizente com o que foi relatado pelo cliente, doação cancelada;
+* Saída2: Caso contrário, processo encerrado.
 
 ### **Doação cancelada:**
 
@@ -208,8 +215,8 @@ Saída 2: caso contrário, processo encerrado.
 ### **Está conservado conforme foi relatado pelo cliente?:**
 
 * Entrada: Conclusão da verificação da qualidade do item;
-* Saída 1: Caso conservação do item esteja dentro dos conformes, processo encerrado;
-* Saída 2: Caso contrário, doação cancelada.
+* Saída: Caso conservação do item esteja dentro dos conformes, processo encerrado;
+* Saída: Caso contrário, doação cancelada.
 
 ### **A doação é cancelada e o usuário fica com o item:**
 
@@ -231,7 +238,7 @@ Saída: produto é separado e empresa segue o próximo passo.
 * Entrada: Após chegada do cliente, empresa aguarda a avaliação do produto;
 * Saída: Cliente verifica o produto.
 
-# **DEVOLUÇÃO DO PRODUTO (ALUGUEL):**
+# **[DEVOLUÇÃO DO PRODUTO (ALUGUEL):](https://github.com/AnaB06/Projeto_Software/wiki/Fluxo-das-Atividades-de-Neg%C3%B3cio#devolu%C3%A7%C3%A3o)**
 ### **1 – CLIENTE:**
 
 ### **Deseja estender o prazo de aluguel?:**
