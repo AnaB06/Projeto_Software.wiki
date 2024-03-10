@@ -236,7 +236,7 @@
 * Entrada: Após chegada do cliente, empresa aguarda a avaliação do produto;
 * Saída: Cliente verifica o produto.
 
-# **[Devolução do Produto (ALUGUEL):](https://github.com/AnaB06/Projeto_Software/wiki/Fluxo-das-Atividades-de-Neg%C3%B3cio#devolu%C3%A7%C3%A3o)**
+# **[Devolução do Produto (ALUGUEL)](https://github.com/AnaB06/Projeto_Software/wiki/Fluxo-das-Atividades-de-Neg%C3%B3cio#devolu%C3%A7%C3%A3o)**
 ### **1 – CLIENTE:**
 
 ### **Deseja estender o prazo de aluguel?:**
