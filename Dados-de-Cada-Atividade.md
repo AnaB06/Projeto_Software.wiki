@@ -166,7 +166,7 @@ Saída 2: caso contrário, processo encerrado.
 * Entrada: Estado de conservação do item não condiz com o que foi relatado pelo cliente;
 * Saída: processo encerrado.
 
-### **SOFTWARE:**
+### **2 - SOFTWARE:**
 
 ### **Fornece endereço do usuário/empresa:**
 
@@ -179,7 +179,7 @@ Saída 2: caso contrário, processo encerrado.
 *Entrada: Recebe os dados do pedido enviados pelo usuário;
 *Saída: Envia os dados para a instituição.
 
-### **EMPRESA/INSTITUIÇÃO:**
+### **3 - EMPRESA/INSTITUIÇÃO:**
 
 ### **Cliente vai até o estabelecimento realizar a doação?:**
 
@@ -218,8 +218,8 @@ Saída 2: caso contrário, processo encerrado.
 
 ### **Separa o produto:**
 
-Entrada1: ação acionada caso solicitado processo de aluguel;
-Saída1: produto é separado e empresa segue o próximo passo.
+Entrada: ação acionada caso solicitado processo de aluguel;
+Saída: produto é separado e empresa segue o próximo passo.
 
 ### **Aguarda a retirada do cliente:**
 
@@ -227,6 +227,7 @@ Saída1: produto é separado e empresa segue o próximo passo.
 * Saída: Após chegada do cliente, empresa segue o próximo passo.
 
 ### **Aguarda avaliação do produto:**
+
 * Entrada: Após chegada do cliente, empresa aguarda a avaliação do produto;
 * Saída: Cliente verifica o produto.
 
