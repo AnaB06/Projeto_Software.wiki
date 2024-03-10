@@ -234,11 +234,74 @@ Saída: produto é separado e empresa segue o próximo passo.
 # **DEVOLUÇÃO DO PRODUTO (ALUGUEL):**
 ### **1 – CLIENTE:**
 
+### **Deseja estender o prazo de aluguel?:**
 
+* Entrada: Comunicação sobre devolução do produto;
+* Saída 1: Caso cliente queira estender o prazo, informa a empresa;
+* Saída 2: Caso contrário, realiza o próximo passo.
 
-### **3 – EMPRESA:**
+### **Gera documento para devolução:**
 
+* Entrada 1: Cliente confirma devolução do produto;
+* Entrada 2: Software fornece os dados da empresa;
+* Saída: Após documento gerado, seguir próximo passo.
 
+### **Usuário se dirige ao estabelecimento:**
+
+* Entrada: Documento para devolução;
+* Saída: Processo encerrado.
+
+### **2 – SOFTWARE:**
+
+### **Comunica empresa/cliente ao final do prazo do aluguel:**
+
+* Entrada: Acessa o prazo de vencimento do aluguel;
+* Saída 1: Comunica o cliente;
+* Saída 2: Comunica a empresa.
+
+### **Fornece os dados da empresa:**
+
+* Entrada: dados da empresa;
+* Saída: envia os dados da empresa para o cliente.
+
+### **Recebe avaliação do cliente:**
+
+* Entrada: avaliação do cliente feita pela empresa;
+* Saída: armazena a informação.
+
+### **3 – PARCEIROS:**
+
+**Reajuste de preço conforme prazo estendido:**
+
+* Entrada: Pedido do cliente para estender o prazo de devolução;
+* Saída: Processo encerrado.
+
+**Aguarda chegada do cliente no estabelecimento:**
+
+* Entrada: Aviso sobre final do prazo do aluguel;
+* Saída: Após chegada do cliente no estabelecimento para devolver o item, segue o próximo passo.
+
+**Verificação do estado do item:**
+
+* Entrada: Item devolvido pelo cliente;
+* Saída: Após a conclusão da avaliação, seguir próximo passo.
+
+### **Foi danificado?:**
+
+* Entrada: Conclusão da avaliação;
+* Saída 1 : Caso item tenha sido danificado pelo cliente, multá-lo de acordo com o prejuízo gerado;
+* Saída 2: Caso contrário, processo encerrado.
+
+### **Cliente é multado conforme as políticas da empresa:**
+
+* Entrada: Conclusão de que o cliente danificou o item;
+* Saída: Após orçamento da multa, prosseguir para avaliar o cliente no website.
+
+## **Cliente é avaliado negativamente:**
+
+* Entrada: Multa para o cliente e avaliação negativa;
+* Saída 1: Software recebe a avaliação negativa;
+* Saída 2: Processo encerrado.
 
 
 
