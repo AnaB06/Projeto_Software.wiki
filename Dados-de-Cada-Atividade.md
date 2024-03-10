@@ -49,13 +49,45 @@
 
 ### **2 – SOFTWARE (ShareItUp):**
 
-* Salva e armazena o cadastro do cliente/empresa;
+### **Salva cadastro:**
 
-* Armazena solicitações de aluguel feitas por clientes;
+* Entrada 1: Dados cadastro do usuário;
 
-* Fornece dados como endereço da empresa/cliente fornecidos no cadastro caso seja necessário;
+* Entrada 2: Dados do cadastro da empresa/instituição;
 
-* Fornece informações de alteração de pedido caso haja.
+* Saída 1: Envia os dados dos cadastros para o banco de dados.
+
+### **Armazena solicitações de aluguel:**
+
+* Entrada 1: Solicitação de aluguel do cliente;
+
+* Entrada 2: Pedido de verificação feito pela empresa sobre solicitações de aluguel;
+
+* Entrada 3: Dados de cadastro do cliente/empresa/instituição.
+
+### **Fornece o endereço da empresa/cliente conforme solicitado:**
+
+* Entrada 1: Dados de cadastro do cliente/empresa/instituição;
+
+* Saída 1: Fornece o endereço do estabelecimento mais próximo do cliente;
+
+* Saída 2: Fornece o endereço do cliente para a instituição;
+
+* Saída 3: Processo encerrado.
+
+### **Alterar:**
+
+* Entrada 1: Pedido de alterar a solicitação;
+
+* Entrada2: Alterações solicitadas pelo cliente;
+
+* Saída1: Retorna para a opção de alterar o pedido:
+
+### **Cancelar:**
+
+* Entrada: Pedido de cancelar a solicitação;
+
+* Saída: Solicitação cancelada.
 
 ### **3 – PARCEIROS:**
 
@@ -91,13 +123,25 @@
 
 * Saída: Processo encerrado.
 
-### **Instituição:**
+### **Verificar retirada de doações (instituição):**
 
-* Verifica o modo de retirada de doações (equipe retira no endereço do usuário ou aguarda o usuário levar o item até a instituição);
+* Entrada: Verifica o modo de retirada de doações;
 
-* No caso de retirada no endereço do cliente, o software fornece os dados necessários;
+* Saída 1: No caso de retirada no endereço do cliente, o software fornece os dados necessários;
 
-* Doação realizada.
+* Saída 2: Aguarda o cliente no estabelecimento.
+
+### **Equipe retira no endereço do cliente:**
+
+* Entrada: Equipe vai até o endereço do cliente retirar as doações;
+
+* Saída: Doação realizada.
+
+### **Aguarda o cliente levar o(s) item(s) até o estabelecimento:**
+
+* Entrada: Aguardar até o cliente chegar com as doações;
+
+* Saída: Doação realizada.
 
 # Processo de Entrega/Retirada 
 
@@ -126,6 +170,7 @@
 * Em caso de aluguel, fornece o endereço do cliente caso o produto seja enviado por uma empresa privada ou pelos correios.
 
 ### **3 – PARCEIROS:**
+
 ### **Empresa (aluguel):**
 
 * Separa o produto que o cliente desejou;
