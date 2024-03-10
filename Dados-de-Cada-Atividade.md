@@ -62,7 +62,7 @@
 ### **Alterar:**
 
 * Entrada 1: Pedido de alterar a solicitação;
-* Entrada2: Alterações solicitadas pelo cliente;
+* Entrada 2: Alterações solicitadas pelo cliente;
 * Saída: Retorna para a opção de alterar o pedido:
 
 ### **Cancelar:**
