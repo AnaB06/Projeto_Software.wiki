@@ -9,6 +9,6 @@ Membros do grupo:
 
 ***
 - Ana Beatriz de Souza -> 24.122.018-5
-- Nathan Dantas Mendes -> 24.122.041-7
 - Luisa Graça -> 24.122.058-1
+- Nathan Dantas Mendes -> 24.122.041-7
 ***
