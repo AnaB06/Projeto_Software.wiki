@@ -14,7 +14,6 @@
 
 -> Atualizações das informações pessoais do usuário.
 
--> Avaliação dos estabelecimentos já frequentados pelo cliente. 
 
 
 # ShareItUp:
