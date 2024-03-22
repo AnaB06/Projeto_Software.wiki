@@ -22,3 +22,11 @@ Clique aqui para visualizar o arquivo -> [Área do cliente](https://github.com/A
 ![image (10)](https://github.com/AnaB06/Projeto_Software/assets/105684295/2110cad9-76c3-4d73-954c-77e957b33cab)
 
 
+Divisão dos protótipos:
+
+***
+- Ana Beatriz de Souza -> 24.122.018-5 (Área Empresas/Área Cliente Doação)
+- Luisa Graça -> 24.122.058-1 (Área Cliente Aluguel)
+- Nathan Dantas Mendes -> 24.122.041-7 (Login/Cadastro/Boas Vindas)
+***
+
