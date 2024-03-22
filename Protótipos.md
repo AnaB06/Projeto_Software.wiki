@@ -27,6 +27,6 @@ Divisão dos protótipos:
 ***
 - Ana Beatriz de Souza -> 24.122.018-5 (Área Empresas/Área Cliente Doação)
 - Luisa Graça -> 24.122.058-1 (Área Cliente Aluguel)
-- Nathan Dantas Mendes -> 24.122.041-7 (Login/Cadastro/Boas Vindas)
+- Nathan Dantas Mendes -> 24.122.041-7 (Login-Cadastro/Boas Vindas)
 ***
 
