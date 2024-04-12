@@ -41,17 +41,17 @@ RF19: O sistema deve oferecer um sistema de avaliação do cliente/empresa/insti
 
 # Requisitos Não Funcionais
 
-Qualidade - desempenho:
+**Qualidade - desempenho:**
 
 RFN01: O sistema deve ter um tempo de resposta rápido (até 5 seg) para consultas de busca, especialmente ao pesquisar centros de doação nas proximidades.
 
-RFN0: O sistema deve garantir a segurança dos dados pessoais dos usuários através da codificação dos dados
+RFN02: O sistema deve garantir a segurança dos dados pessoais dos usuários através da codificação dos dados
 
 RFN03: O sistema deve ser facilmente mantido e atualizado ao longo do tempo, garantindo que novos recursos possam ser adicionados e bugs possam ser corrigidos de maneira eficiente.
 
 RFN04: O sistema deve apresentar uma interface de fácil compreensão que não permita erros graves cometidos pelo usuário/empresa.
 
-Restrições técnicas:
+**Restrições técnicas:**
 
 RFN05: O sistema deve armazenar os cadastros realizados em um banco de dados (relacional ou nao relacional).
 
