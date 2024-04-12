@@ -61,3 +61,20 @@ RFN07: O sistema deve ser implementado usando a linguagem javascript.
 
 # Stakeholders
 
+* Clientes: usuários que utilizam o aplicativo ou site ShareItUP como meio de adquirir aluguéis. 
+
+* Parceiros: estabelecimentos conectados ao ShareItUP que entregam suas mercadorias através da plataforma. 
+
+* Entregadores: profissionais envolvidos na tarefa de entrega do produto aos clientes. 
+
+* Acionistas e investidores: pessoas físicas que investiram na organização, seja comprando suas ações ou fornecendo recursos financeiros. 
+
+* Funcionários: trabalhadores e associados ativos para garantir o funcionamento e a expansão do negócio. 
+
+* Fornecedores: empresas e indivíduos que fornecem à empresa recursos, componentes, serviços e produtos essenciais para o funcionamento da empresa. 
+
+* Mídia: os influenciadores, incluindo influenciadores digitais e outras formas de opinião que podem influenciar a reputação e a imagem de uma empresa. 
+
+* Doações: serviços que favorecem as comunidades onde a ShareItUP atua, impactando com a presença da empresa em suas regiões.
+
+* Concorrentes: outras empresas do setor de serviços de aluguéis onde competem no mercado.
