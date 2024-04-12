@@ -41,19 +41,19 @@ RF19: O sistema deve oferecer um sistema de avaliação do cliente/empresa/insti
 
 # Requisitos Não Funcionais
 
-**Qualidade - desempenho:**
+**Características de qualidade:**
 
 RFN01: O sistema deve ter um tempo de resposta rápido (até 5 seg) para consultas de busca, especialmente ao pesquisar centros de doação nas proximidades.
 
 RFN02: O sistema deve garantir a segurança dos dados pessoais dos usuários através da codificação dos dados
 
-RFN03: O sistema deve ser facilmente mantido e atualizado ao longo do tempo, garantindo que novos recursos possam ser adicionados e bugs possam ser corrigidos de maneira eficiente.
+RFN03: O sistema deve ser escalável, bem documentado e possuir componentes separados que permitam a manutenção de múltiplas funções sem que seja necessário fechar o sistema inteiro ou prejudicar outras funções no processo.
 
 RFN04: O sistema deve apresentar uma interface de fácil compreensão que não permita erros graves cometidos pelo usuário/empresa.
 
 **Restrições técnicas:**
 
-RFN05: O sistema deve armazenar os cadastros realizados em um banco de dados (relacional ou nao relacional).
+RFN05: O sistema deve armazenar os cadastros realizados em um banco de dados (relacional ou não relacional).
 
 RFN06: O sistma do aplicativo deve ser desenvolvido utilizando tecnologias que sejam compatíveis com as plataformas móveis mais comuns, como iOS e Android, garantindo que o aplicativo seja acessível para a maior parte dos usuários.
 
@@ -63,18 +63,14 @@ RFN07: O sistema deve ser implementado usando a linguagem javascript.
 
 * Clientes: usuários que utilizam o aplicativo ou site ShareItUP como meio de adquirir aluguéis. 
 
-* Parceiros: estabelecimentos conectados ao ShareItUP que entregam suas mercadorias através da plataforma. 
+* Parceiros: estabelecimentos conectados ao ShareItUP que entregam suas mercadorias através da plataforma, sendo elas, empresas e indivíduos que fornecem à empresa recursos, componentes, serviços e produtos essenciais para o funcionamento da empresa.
 
 * Entregadores: profissionais envolvidos na tarefa de entrega do produto aos clientes. 
 
 * Acionistas e investidores: pessoas físicas que investiram na organização, seja comprando suas ações ou fornecendo recursos financeiros. 
 
-* Funcionários: trabalhadores e associados ativos para garantir o funcionamento e a expansão do negócio. 
-
-* Fornecedores: empresas e indivíduos que fornecem à empresa recursos, componentes, serviços e produtos essenciais para o funcionamento da empresa. 
+* Desenvolvedores: trabalhadores e associados ativos para garantir o funcionamento e a expansão do negócio.  
 
 * Mídia: os influenciadores, incluindo influenciadores digitais e outras formas de opinião que podem influenciar a reputação e a imagem de uma empresa. 
-
-* Doações: serviços que favorecem as comunidades onde a ShareItUP atua, impactando com a presença da empresa em suas regiões.
 
 * Concorrentes: outras empresas do setor de serviços de aluguéis onde competem no mercado.
