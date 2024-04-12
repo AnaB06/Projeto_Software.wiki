@@ -41,8 +41,6 @@ RF19: O sistema deve oferecer um sistema de avaliação do cliente/empresa/insti
 
 # Requisitos Não Funcionais
 
-# Stakeholders
-
 Qualidade - desempenho:
 
 RFN01: O sistema deve ter um tempo de resposta rápido (até 5 seg) para consultas de busca, especialmente ao pesquisar centros de doação nas proximidades.
@@ -60,3 +58,6 @@ RFN05: O sistema deve armazenar os cadastros realizados em um banco de dados (re
 RFN06: O sistma do aplicativo deve ser desenvolvido utilizando tecnologias que sejam compatíveis com as plataformas móveis mais comuns, como iOS e Android, garantindo que o aplicativo seja acessível para a maior parte dos usuários.
 
 RFN07: O sistema deve ser implementado usando a linguagem javascript.
+
+# Stakeholders
+
