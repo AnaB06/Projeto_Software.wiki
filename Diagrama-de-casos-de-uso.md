@@ -1,2 +1,2 @@
 # Diagrama
-![Diagrama de caso de uso](https://github.com/AnaB06/Projeto_Software/assets/104024701/a332a5cd-7588-4be4-b8f7-b4aa01f689b8)
+![Diagrama de caso de uso_](https://github.com/AnaB06/Projeto_Software/assets/104024701/71435988-1706-4eb6-9884-fd1ee18a5cbb)
