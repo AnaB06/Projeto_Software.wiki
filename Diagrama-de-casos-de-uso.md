@@ -1,5 +1,5 @@
 
-![image](https://github.com/AnaB06/Projeto_Software/assets/162132631/f85be85c-0c59-4aab-96d2-bd059d7f5006)
+![image](https://github.com/AnaB06/Projeto_Software/assets/162132631/bba427f6-b4a1-470a-8908-3d3b633694a3)
 
 # Tabela de Rastreabilidade 
 
