@@ -10,7 +10,7 @@
 </tr>
 
 <tr>
-<td><b>RF01 <br/> RF04</b></td> <td>UC-01 Realizar Cadastro</td>
+<td><b>RF01 <br/> RF04</b></td> <td>UC-01 Autoregistrar</td>
 </tr>
 
 <tr>
