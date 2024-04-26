@@ -1,6 +1,5 @@
 
-![Diagrama de caso de uso_](https://github.com/AnaB06/Projeto_Software/assets/104024701/71435988-1706-4eb6-9884-fd1ee18a5cbb)
-
+![image](https://github.com/AnaB06/Projeto_Software/assets/162132631/f85be85c-0c59-4aab-96d2-bd059d7f5006)
 
 # Tabela de Rastreabilidade 
 
