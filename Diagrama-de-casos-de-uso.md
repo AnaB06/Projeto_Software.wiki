@@ -11,7 +11,7 @@
 </tr>
 
 <tr>
-<td><b>RF01 <br/> RF04</b></td> <td>UC-01 Realizar Cadastro</td>
+<td><b>RF01</b></td> <td>UC-01 Realizar Cadastro</td>
 </tr>
 
 <tr>
@@ -19,11 +19,11 @@
 </tr>
 
 <tr>
-<td><b>RF03</b></td> <td>UC-03 Alterar Dados do Perfil</td>
+<td><b>RF03 <br/> RF05 </b></td> <td>UC-03 Alterar Dados do Perfil</td>
 </tr>
 
 <tr>
-<td><b>RF05 <br/> RF06 <br/> RF07</b></td> <td>UC-04 Solicitar Aluguel</td>
+<td><b>RF04</b></td> <td>UC-04 Solicitar Aluguel</td>
 </tr>
 
 <tr>
@@ -51,7 +51,7 @@
 </tr>
 
 <tr>
-<td><b>RF01</b></td> <td>UC-11 Solicitar Doação</td>
+<td><b>RF06</b></td> <td>UC-11 Solicitar Doação</td>
 </tr>
 
 <tr>
