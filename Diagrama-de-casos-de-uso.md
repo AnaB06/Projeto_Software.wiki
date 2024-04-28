@@ -1,5 +1,6 @@
 
-![image](https://github.com/AnaB06/Projeto_Software/assets/162132631/0e3bc40b-8900-4d3f-9b97-2a9bdb37c19d)
+![Diagrama de caso de uso](https://github.com/AnaB06/Projeto_Software/assets/105684295/e3e990c2-507d-4528-835e-68d0fd55cb56)
+
 
 # Tabela de Rastreabilidade 
 
@@ -10,7 +11,7 @@
 </tr>
 
 <tr>
-<td><b>RF01 <br/> RF04</b></td> <td>UC-01 Autoregistrar</td>
+<td><b>RF01 <br/> RF04</b></td> <td>UC-01 Realizar Cadastro</td>
 </tr>
 
 <tr>
@@ -26,23 +27,47 @@
 </tr>
 
 <tr>
-<td><b>RF01</b></td> <td>UC-05 Solicitar Doação</td>
+<td><b>RF05 <br/> RF06 <br/> RF07</b></td> <td>UC-05 Navegar Pelo Menu</td>
 </tr>
 
 <tr>
-<td><b>RF01</b></td> <td>UC-06 Solicitar Alterações nos Pedidos de Aluguel</td>
+<td><b>RF05 <br/> RF06 <br/> RF07</b></td> <td>UC-06 Agendar Retirada do Produto</td>
 </tr>
 
 <tr>
-<td><b>RF01</b></td> <td>UC-07 Realizar Pagamento</td>
+<td><b>RF05 <br/> RF06 <br/> RF07</b></td> <td>UC-07 Solicitar Alterações nos Pedidos de Aluguel</td>
 </tr>
 
 <tr>
-<td><b>RF01</b></td> <td>UC-08 Registrar os Pontos de Fidelidade do Cliente</td>
+<td><b>RF05 <br/> RF06 <br/> RF07</b></td> <td>UC-08 Confirmar Pedido</td>
 </tr>
 
 <tr>
-<td><b>RF01</b></td> <td>UC-09 Realizar Avaliações</td>
+<td><b>RF05 <br/> RF06 <br/> RF07</b></td> <td>UC-09 Cancelar Pedido</td>
+</tr>
+
+<tr>
+<td><b>RF01</b></td> <td>UC-10 Realizar Pagamento</td>
+</tr>
+
+<tr>
+<td><b>RF01</b></td> <td>UC-11 Solicitar Doação</td>
+</tr>
+
+<tr>
+<td><b>RF01</b></td> <td>UC-12 Escolher método de entrega do item</td>
+</tr>
+
+<tr>
+<td><b>RF01</b></td> <td>UC-13 Registrar os pontos de fidelidade do cliente</td>
+</tr>
+
+<tr>
+<td><b>RF01</b></td> <td>UC-14 Utilizar os pontos de fidelidade</td>
+</tr>
+
+<tr>
+<td><b>RF01</b></td> <td>UC-15 Realizar avaliações</td>
 </tr>
 
 </table>
