@@ -1,6 +1,6 @@
 # Requisitos Funcionais
 
-RF01: O sistema deve fornecer opções de cadastro e login;
+RF01: O sistema deve fornecer opções de cadastro;
 
 RF02: O sistema deve fornecer opções de login;
 
