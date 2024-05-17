@@ -296,3 +296,123 @@ A empresa que o cliente deseja realizar o aluguel não aceita que descontos seja
 
 # UC-15 Realizar Avaliações 
 
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UUC-13 Registrar os pontos de fidelidade do cliente></td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>A instituição registra os pontos de fidelidade do cliente </td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Instituição</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td>
+1 - Cliente ser cadastrado no sistema<br/>
+2 - Cliente realizar com sucesso pelo menos uma doação
+</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>O cliente passa a possuir pontos de fidelidade registrados para serem utilizados como desconto na ação de realizar aluguel</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+1 - A instituição verifica se o cliente já realizou doações pelo sistema;<br/>
+2 - A instituição registra pontos de fidelidade para o cliente conforme as doações que ele realizou.
+
+
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td>
+1 - A instituição verifica que o cliente não realizou nenhuma doação pelo sistema;<br/>
+2 - A instituição não registra os pontos de fidelidade.
+ <td></td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>
+1 - A instituição verifica que o cliente atingiu o limite de desconto;<br/>
+2 - A instituição não registra os pontos de fidelidade.
+
+</td>
+</tr>
+
+
+</table>
+
+
+# UC-14 Utilizar Pontos de Fidelidade
+
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UC-15 Realizar avaliações></td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>O cliente, a empresa e/ou a instituição são avaliados e/ou realizam avaliações</td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Cliente, Empresa, Instituição</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td>
+1 - O cliente, a empresa e a instituição precisam estar cadastrados no sistema;<br/>
+2 - É necessário que o cliente tenha realizado com sucesso pelo menos uma compra ou doação;<br/>
+3 - É necessário que a empresa tenha vendido com sucesso pelo menos um aluguel do seu catálogo;<br/>
+4 - É necessário que a instituição tenha recebido com sucesso pelo menos uma doação.
+
+
+</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>O cliente avalia a empresa no caso de aluguel, ou a instituição no caso de doação, assim como a empresa e/ou a instituição avaliam o cliente </td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+1 - O cliente verifica pelo sistema se ele já realizou avaliação para a empresa;<br/>
+2 - O cliente avalia a empresa em que realizou o aluguel;<br/>
+3 - A empresa avalia o cliente que pagou pelo aluguel;<br/>
+4 - O cliente verifica pelo sistema se ele já realizou avaliação para a instituição;<br/>
+5 - O cliente avalia a instituição que recebeu sua doação;<br/>
+6 - A instituição avalia o cliente que realizou a doação.
+
+
+
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td>
+1 - Um ou mais atores escolhem pular o processo de avaliação
+ <td></td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>
+1 - O cliente confirma pelo sistema que ele já realizou avaliação para a empresa;<br/>
+2 - O cliente pula o processo de avaliação;<br/>
+3 - O cliente confirma pelo sistema que ele já realizou avaliação para a instituição;<br/>
+4 - O cliente pula o processo de avaliação.
+
+
+</td>
+</tr>
+
+
+</table>
+
