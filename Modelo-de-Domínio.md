@@ -1,4 +1,6 @@
-![MODELO DE DOMÍNIO](https://github.com/AnaB06/Projeto_Software/assets/162132631/34e8147a-175a-4133-9a13-3c729cfd07be)
+
+![MODELO DE DOMÍNIO (1)](https://github.com/AnaB06/Projeto_Software/assets/162132631/03efcab7-3ec8-4af9-9c56-d4816d41ca38)
+
 
 <table> 
 <tr> <td> <b>CLASSE</b> </td>  <td> <b>DESCRIÇÃO</b> </td> </tr>
