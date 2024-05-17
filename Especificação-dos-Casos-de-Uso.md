@@ -276,15 +276,13 @@ Há danos ou atraso na devolução do aluguel:<br/>
 
 <tr>
 <td><b>Fluxo Alternativo</b></td>
-1 - A instituição verifica que o cliente não realizou nenhuma doação pelo sistema;<br/>
-2 - A instituição não registra os pontos de fidelidade.
+1 - O cliente escolhe não utilizar os pontos de fidelidade
  <td></td>
 </tr>
 
 <tr>
 <td><b>Fluxo de Exceção</b></td> <td>
-1 - A instituição verifica que o cliente atingiu o limite de desconto;<br/>
-2 - A instituição não registra os pontos de fidelidade.
+A empresa que o cliente deseja realizar o aluguel não aceita que descontos sejam aplicados sobre a compra
 
 </td>
 </tr>
