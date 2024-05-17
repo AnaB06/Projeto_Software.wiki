@@ -215,10 +215,10 @@ Há danos ou atraso na devolução do aluguel:<br/>
 </tr>
 
 <tr>
-<td><b>Fluxo Alternativo</b></td>
+<td><b>Fluxo Alternativo</b></td> <td>
 1 - A instituição verifica que o cliente não realizou nenhuma doação pelo sistema;<br/>
 2 - A instituição não registra os pontos de fidelidade.
- <td></td>
+ </td>
 </tr>
 
 <tr>
