@@ -275,9 +275,9 @@ Há danos ou atraso na devolução do aluguel:<br/>
 </tr>
 
 <tr>
-<td><b>Fluxo Alternativo</b></td>
+<td><b>Fluxo Alternativo</b></td> <td>
 1 - O cliente escolhe não utilizar os pontos de fidelidade
- <td></td>
+ </td>
 </tr>
 
 <tr>
@@ -340,9 +340,9 @@ A empresa que o cliente deseja realizar o aluguel não aceita que descontos seja
 </tr>
 
 <tr>
-<td><b>Fluxo Alternativo</b></td>
+<td><b>Fluxo Alternativo</b></td> <td>
 1 - Um ou mais atores escolhem pular o processo de avaliação
- <td></td>
+ </td>
 </tr>
 
 <tr>
