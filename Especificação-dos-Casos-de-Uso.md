@@ -27,19 +27,27 @@
 </tr>
 
 <tr>
-<td><b>Pós-Condição<br/> RF22 <br/> RF18 <br/> RF20 </b></td> <td>UC-04 Solicitar Aluguel</td>
+<td><b>Pós-Condição </b></td> <td>O sistema disponibilizará a opção de alterar ou confirmar o pedido</td>
 </tr>
 
 <tr>
-<td><b>Fluxo Principal<br/> RF09</b></td> <td>UC-05 Navegar Pelo Menu</td>
+<td><b>Fluxo Principal</b></td> <td>
+O cliente escolhe um produto que deseja alugar:<br/>
+1 – O cliente escolhe a opção de agendar a retirada do produto;<br/>
+2 – O sistema oferece as datas livres para a retirada;<br/>
+3 – O cliente escolhe a data desejada para retirar o aluguel da loja;<br/>
+4 – O Sistema confirma o agendamento e exibea tela de pagamento;<br/>
+5 – O cliente realiza o pagamento; <br/>
+6 – O Sistema confirma o pagamento
+</td>
 </tr>
 
 <tr>
-<td><b>Fluxo Alternativo</b></td> <td>UC-06 Agendar Retirada do Produto</td>
+<td><b>Fluxo Alternativo</b></td> <td></td>
 </tr>
 
 <tr>
-<td><b>Fluxo de Exceção</b></td> <td>UC-06 Agendar Retirada do Produto</td>
+<td><b>Fluxo de Exceção</b></td> <td>O cliente não aparece para a retirada do produto e recebe uma notificação para reagendar a data</td>
 </tr>
 
 
