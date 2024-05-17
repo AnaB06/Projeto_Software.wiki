@@ -182,7 +182,7 @@ Há danos ou atraso na devolução do aluguel:<br/>
 <table> 
 
 <tr>
-<td><b>Identificação</b></td> <td><b>UUC-13 Registrar os pontos de fidelidade do cliente></td>
+<td><b>Identificação</b></td> <td><b>UC-13 Registrar os pontos de fidelidade do cliente></td>
 </tr>
 
 <tr>
@@ -294,65 +294,7 @@ A empresa que o cliente deseja realizar o aluguel não aceita que descontos seja
 
 
 
-# UC-15 Realizar Avaliações 
-
-<table> 
-
-<tr>
-<td><b>Identificação</b></td> <td><b>UUC-13 Registrar os pontos de fidelidade do cliente></td>
-</tr>
-
-<tr>
-<td><b>Função</b></td> <td>A instituição registra os pontos de fidelidade do cliente </td>
-</tr>
-
-
-<tr>
-<td><b>Atores</b></td> <td>Instituição</td>
-</tr>
-
-<tr>
-<td><b>Pré-Condição</b></td> <td>
-1 - Cliente ser cadastrado no sistema<br/>
-2 - Cliente realizar com sucesso pelo menos uma doação
-</td>
-</tr>
-
-<tr>
-<td><b>Pós-Condição </b></td> <td>O cliente passa a possuir pontos de fidelidade registrados para serem utilizados como desconto na ação de realizar aluguel</td>
-</tr>
-
-<tr>
-<td><b>Fluxo Principal</b></td> <td>
-1 - A instituição verifica se o cliente já realizou doações pelo sistema;<br/>
-2 - A instituição registra pontos de fidelidade para o cliente conforme as doações que ele realizou.
-
-
-</td>
-</tr>
-
-<tr>
-<td><b>Fluxo Alternativo</b></td>
-1 - A instituição verifica que o cliente não realizou nenhuma doação pelo sistema;<br/>
-2 - A instituição não registra os pontos de fidelidade.
- <td></td>
-</tr>
-
-<tr>
-<td><b>Fluxo de Exceção</b></td> <td>
-1 - A instituição verifica que o cliente atingiu o limite de desconto;<br/>
-2 - A instituição não registra os pontos de fidelidade.
-
-</td>
-</tr>
-
-
-</table>
-
-
-# UC-14 Utilizar Pontos de Fidelidade
-
-<table> 
+# UC-15 Realizar Avaliações  
 
 <tr>
 <td><b>Identificação</b></td> <td><b>UC-15 Realizar avaliações></td>
