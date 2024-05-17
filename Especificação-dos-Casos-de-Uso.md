@@ -295,6 +295,7 @@ A empresa que o cliente deseja realizar o aluguel não aceita que descontos seja
 
 
 # UC-15 Realizar Avaliações  
+<table>
 
 <tr>
 <td><b>Identificação</b></td> <td><b>UC-15 Realizar avaliações></td>
