@@ -3,6 +3,68 @@
 # UC-03 Alterar Dados do Login 
 # UC-04 Solicitar Aluguel
 
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UC – 04 Solicitar Aluguel></td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>Solicitação para alugar peças de roupa</td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Cliente</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td>Estar logado no sistema</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>Mudança de tela para o menu de navegação</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+O cliente solicita o aluguel:<br/>
+1– O cliente solicita o aluguel;<br/>
+2– O Sistema apresenta o menu com as opções de aluguel;<br/>
+3 – O cliente escolhe o que deseja alugar;<br/>
+4 – O Sistema apresenta as opções de agendamento para a retirada do produto ou alterações no pedido de aluguel;<br/>
+5 – O cliente escolhe o dia e o horário disponível para a retirada;<br/>
+6 – O Sistema valida os dados e confirma o pedido de aluguel.
+
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td> <td>
+O cliente solicita o aluguel, mas deseja alterar o pedido:
+1 – O cliente solicita o aluguel;<br/>
+2 –  O Sistema apresenta o menu com as opções de aluguel;<br/>
+3 – O cliente escolhe o que deseja alugar;<br/>
+4 - O Sistema apresenta as opções de agendamento para a retirada do produto ou alterações no pedido de aluguel;<br/>
+5 – O cliente escolhe alterar o pedido;<br/>
+6 – O sistema disponibiliza a alteração no pedido;<br/>
+7 – O cliente altera o pedido;<br/> 
+8 – O sistema confirma a alteração e apresenta opções de agendamento para a retirada do produto;<br/>
+9 - O cliente escolhe o dia e o horário disponível para a retirada;<br/>
+10 – O Sistema valida os dados e confirma o pedido de aluguel.
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>O cliente solicita o aluguel, mas não possui cadastro ainda</td>
+</tr>
+
+
+</table>
+
+
+
+
 
 # UC-05 Navegar pelo Menu 
 # UC-06 Agendar Retirada do Produto 
@@ -60,6 +122,57 @@ O cliente escolhe um produto que deseja alugar:<br/>
 # UC-08 Confirmar Pedido 
 # UC-09 Cancelar Pedido 
 # UC-10 Realizar Pagamento 
+
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UC – 10 Realizar Pagamento></td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>Realizar o pagamento referente aos itens de aluguel</td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Cliente, Empresa</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td>Ter confirmado o pedido de aluguel</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>O sistema disponibilizará a realização de avaliações</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+O cliente deseja pagar pelos itens de aluguel:<br/>
+1 – O sistema disponibiliza o formulário perguntando qual o método de pagamento;<br/>
+2 - O cliente escolhe o método de pagamento e insere as informações necessárias;<br/>
+3 – O Sistema processa o pagamento e retorna com a notificação ao cliente e á empresa;<br/>
+4 – A empresa confirma, separa o pedido e aguarda até a retirada do cliente.
+
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td> <td></td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>
+Há danos ou atraso na devolução do aluguel:<br/>
+1 - A empresa avaliará a gravidade da situação e disponibilizará o valor da multa a ser acertada;<br/>
+2 – O cliente confere a multa e realiza o pagamento;<br/>
+3 – A empresa confirma o pagamento e a devolução do aluguel
+</td>
+</tr>
+
+
+</table>
+
 
 
 # UC-11 Solicitar Doação 
