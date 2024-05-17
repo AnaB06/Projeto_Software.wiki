@@ -179,8 +179,121 @@ Há danos ou atraso na devolução do aluguel:<br/>
 # UC-12 Escolher Método de Entrega do Item 
 # UC-13 Registrar os Pontos de Fidelidade do Cliente 
 
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UUC-13 Registrar os pontos de fidelidade do cliente></td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>A instituição registra os pontos de fidelidade do cliente </td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Instituição</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td>
+1 - Cliente ser cadastrado no sistema<br/>
+2 - Cliente realizar com sucesso pelo menos uma doação
+</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>O cliente passa a possuir pontos de fidelidade registrados para serem utilizados como desconto na ação de realizar aluguel</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+1 - A instituição verifica se o cliente já realizou doações pelo sistema;<br/>
+2 - A instituição registra pontos de fidelidade para o cliente conforme as doações que ele realizou.
+
+
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td>
+1 - A instituição verifica que o cliente não realizou nenhuma doação pelo sistema;<br/>
+2 - A instituição não registra os pontos de fidelidade.
+ <td></td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>
+1 - A instituição verifica que o cliente atingiu o limite de desconto;<br/>
+2 - A instituição não registra os pontos de fidelidade.
+
+</td>
+</tr>
+
+
+</table>
+
 
 # UC-14 Utilizar Pontos de Fidelidade
+
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UC-14 Utilizar os pontos de fidelidade></td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>Cliente obtém desconto com o uso dos pontos de fidelidade</td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Cliente</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td>
+1 - Cliente ser cadastrado no sistema;<br/>
+2 - Cliente ter realizado pelo menos uma doação;<br/>
+3 - Cliente deseja realizar um aluguel.
+
+</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>Desconto aplicado no valor final do aluguel que o cliente deseja realizar </td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+1 - O cliente seleciona o item que deseja alugar;<br/>
+2 - O cliente verifica pelo sistema se a empresa que fornece o item aceita o uso dos pontos de fidelidade;<br/>
+3 - O cliente aplica seus pontos de fidelidade acumulados;<br/>
+4 - O cliente consegue desconto no valor final da compra.
+
+
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td>
+1 - A instituição verifica que o cliente não realizou nenhuma doação pelo sistema;<br/>
+2 - A instituição não registra os pontos de fidelidade.
+ <td></td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>
+1 - A instituição verifica que o cliente atingiu o limite de desconto;<br/>
+2 - A instituição não registra os pontos de fidelidade.
+
+</td>
+</tr>
+
+
+</table>
+
+
+
 
 
 # UC-15 Realizar Avaliações 
