@@ -38,7 +38,7 @@
 <tr>
 <td><b>Fluxo Alternativo</b></td> <td>
 1 – O cliente deixa um campo obrigatório vazio;<br/>
-2 – O sistema exibe uma mensagem de erro solicitando o preenchimento de todos os campos obrigatórios.
+2 – O sistema exibe uma mensagem de erro solicitando o preenchimento de todos os campos obrigatórios
 </td>
 </tr>
 
