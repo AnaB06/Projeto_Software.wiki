@@ -92,7 +92,7 @@
 
 <tr>
 <td><b>Fluxo Alternativo</b></td> <td>
-1 – O sistema detecta que a senha está incorreta;
+1 – O sistema detecta que a senha está incorreta;<br/>
 2 – O sistema exibe uma mensagem de erro informando o usuário que a senha está incorreta.
 </td>
 </tr>
