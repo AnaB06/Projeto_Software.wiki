@@ -108,8 +108,54 @@
 
 
 
-# UC-03 Alterar Dados do Login
+# UC-03 Alterar Dados do Perfil
 
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UC – 03 Alterar dados do perfil</td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>Permitir que o usuário altere as informações relacionadas ao seu login, como nome, email, senha, endereço, etc</td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Cliente</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td>O usuário deve estar cadastrado no sistema</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>As informações de login do usuário são atualizadas no sistema</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+1 – O usuário acessa as configurações da sua conta;<br/>
+2 – O usuário seleciona a opção para alterar os dados de login;<br/>
+3 – O sistema exibe o formulário de alteração de dados de login;<br/>
+4 – O usuário atualiza os campos desejados;<br/>
+5 – O usuário salva as alterações feitas;<br/>
+6 – O sistema valida as novas informações inseridas;<br/>
+7 – As informações são validadas, e o sistema atualiza os dados de login do usuário;<br/>
+8 – O sistema exibe uma mensagem de sucesso informando que as alterações foram salvas com êxito.
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td> <td>    </td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>Falha no sistema ao salvar as alterações</td>
+</tr>
+
+
+</table>
 
 
 
@@ -180,6 +226,49 @@ O cliente solicita o aluguel, mas deseja alterar o pedido:
 
 
 # UC-05 Navegar pelo Menu 
+
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UC-05 Navegar pelo menu</td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>Permitir que o usuário navegue pelas opções do menu de itens disponíveis para alugar</td>
+</tr>
+
+<tr>
+<td><b>Atores</b></td> <td>Cliente</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td>O usuário deve estar logado em sua conta no sistema e deve ter escolhido a opção de realizar aluguel na tela inicial</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>O usuário terá escolhido o(s) produto(s) que deseja alugar e será direcionado para a tela de realização de pagamento</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+
+1 – O cliente visualiza o menu de itens disponíveis para aluguel na interface da empresa;<br/>
+2 – O cliente navega pelos itens disponíveis e escolhe o que deseja alugar;<br/>
+3 – O cliente seleciona o item desejado, adicionando-o à sacola de compras.
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td> <td></td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>Erro de carregamento da página de menu</td>
+</tr>
+
+
+</table>
+
 
 
 
@@ -285,8 +374,111 @@ O cliente escolhe um produto que deseja alugar:<br/>
 
 
 # UC-08 Confirmar Pedido 
+
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UC-08 Confirmar pedido</td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>Permitir que o cliente confirme o(s) item(s) selecionado(s) no carrinho de compras antes de efetuar o pagamento</td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Cliente</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td> O cliente deve estar autenticado no sistema e possuir um ou mais itens adicionados ao carrinho de compras</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>O pedido é confirmado e o cliente é redirecionado para a página de pagamento</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+
+1 – O cliente revisa os itens selecionados no carrinho de compras;<br/>
+2 – O cliente confirma os itens selecionados clicando no botão "Confirmar Pedido";<br/>
+3 – O sistema registra o pedido e exibe uma mensagem de confirmação.
+
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td> <td></td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>
+Carrinho de compras vazio:
+1 – O cliente tenta confirmar o pedido;<br/>
+2 – O sistema verifica que o carrinho de compras está vazio;<br/>
+3 – O sistema exibe uma mensagem de erro ao cliente: "Seu carrinho de compras está vazio. Adicione itens antes de confirmar o pedido."
+
+</td>
+</tr>
+
+
+</table>
+
+
+
+
 # UC-09 Cancelar Pedido 
 
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UC-09 Cancelar pedido</td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>Permitir que o cliente cancele um pedido que ele já confirmou anteriormente</td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Cliente</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td> O cliente deve ter um pedido confirmado no sistema</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>O pedido é cancelado e o item é removido do sistema de pedidos</td>
+</tr>
+
+<tr>
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+
+1 – O cliente acessa a página de pedidos na interface do aplicativo;<br/>
+2 – O cliente seleciona o pedido que deseja cancelar;<br/>
+3 – O cliente solicita o cancelamento do pedido clicando no botão "Cancelar Pedido";<br/>
+4 – O sistema confirma o cancelamento do pedido e remove os itens do pedido.
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td> <td></td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>
+Pedido não Encontrado:
+1 – O cliente tenta cancelar um pedido;<br/>
+2 – O pedido não é encontrado no sistema;<br/>
+3 – O sistema exibe uma mensagem de erro ao cliente: "Pedido não encontrado. Verifique os detalhes do pedido e tente novamente."
+</td>
+</tr>
+
+
+</table>
 
 
 
