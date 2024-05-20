@@ -1,6 +1,116 @@
 # UC-01 Realizar Cadastro 
+
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UC – 01 Realizar cadastro </td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>Permitir que um novo usuário crie uma conta no sistema fornecendo as informações necessárias</td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Cliente</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td>O usuário deve ter acesso ao sistema e estar na página de cadastro</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>Uma nova conta de usuário é criada e armazenada no sistema</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+1 – O usuário acessa a página de cadastro;<br/>
+2 – O sistema exibe o formulário de cadastro;<br/>
+3 – O usuário preenche os campos obrigatórios (nome, email, senha, etc.);<br/>
+4 – O usuário clica no botão "Cadastrar";<br/>
+5 – O sistema valida as informações inseridas;<br/>
+6 – O sistema cria uma nova conta de usuário no banco de dados;<br/>
+7 – O sistema exibe uma mensagem de sucesso e redireciona o usuário para a página de doação e aluguel.
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td> <td>
+1 – O cliente deixa um campo obrigatório vazio;<br/>
+2 – O sistema exibe uma mensagem de erro solicitando o preenchimento de todos os campos obrigatórios.
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>Falha no envio do email de confirmação</td>
+</tr>
+
+
+</table>
+
+
+
+
+
 # UC-02 Realizar Login
-# UC-03 Alterar Dados do Login 
+
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UC – 02 Realizar login </td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>Permitir que um usuário existente acesse sua conta no sistema inserindo seus dados de login</td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Cliente</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td>O usuário deve ter uma conta previamente cadastrada no sistema</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>O usuário é autenticado e tem acesso à sua conta e às funcionalidades permitidas para usuários logados</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+1 – O usuário acessa a página de login;<br/>
+2 – O sistema exibe o formulário de login;<br/>
+3 – O usuário preenche os campos obrigatórios (email e senha);<br/>
+4 – O usuário clica no botão "Entrar";<br/>
+5 – O sistema valida as credenciais inseridas;<br/>
+6 – As credenciais são validadas, e o sistema autentica o usuário;<br/>
+7 – O sistema redireciona o usuário para a página inicial do perfil do usuário logado.
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td> <td>
+1 – O sistema detecta que a senha está incorreta;
+2 – O sistema exibe uma mensagem de erro informando o usuário que a senha está incorreta.
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>Falha na conexão do banco de dados do sistema</td>
+</tr>
+
+
+</table>
+
+
+
+
+
+# UC-03 Alterar Dados do Login
+
+
 
 
 
