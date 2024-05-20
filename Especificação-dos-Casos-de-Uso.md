@@ -1,12 +1,15 @@
 # UC-01 Realizar Cadastro 
 # UC-02 Realizar Login
 # UC-03 Alterar Dados do Login 
+
+
+
 # UC-04 Solicitar Aluguel
 
 <table> 
 
 <tr>
-<td><b>Identificação</b></td> <td><b>UC – 04 Solicitar Aluguel></td>
+<td><b>Identificação</b></td> <td><b>UC – 04 Solicitar Aluguel</td>
 </tr>
 
 <tr>
@@ -67,18 +70,20 @@ O cliente solicita o aluguel, mas deseja alterar o pedido:
 
 
 # UC-05 Navegar pelo Menu 
+
+
+
 # UC-06 Agendar Retirada do Produto 
 
 <table> 
 
 <tr>
-<td><b>Identificação</b></td> <td><b>UC-06 Agendar Retirada do Produto></td>
+<td><b>Identificação</b></td> <td><b>UC-06 Agendar Retirada do Produto</td>
 </tr>
 
 <tr>
 <td><b>Função</b></td> <td>Agendar uma data e horário para a retirada do produto em determinada loja</td>
 </tr>
-
 
 <tr>
 <td><b>Atores</b></td> <td>Cliente</td>
@@ -100,7 +105,7 @@ O cliente escolhe um produto que deseja alugar:<br/>
 3 – O cliente escolhe a data desejada para retirar o aluguel da loja;<br/>
 4 – O Sistema confirma o agendamento e exibea tela de pagamento;<br/>
 5 – O cliente realiza o pagamento; <br/>
-6 – O Sistema confirma o pagamento
+6 – O Sistema confirma o pagamento.
 </td>
 </tr>
 
@@ -119,14 +124,68 @@ O cliente escolhe um produto que deseja alugar:<br/>
 
 
 # UC-07 Solicitar Alterações nos Pedidos de Aluguel 
+
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UC-07 Solicitar alterações no pedido de aluguel</td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>Cliente solicita alterações em um pedido prévio</td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Cliente</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td> O usuário deve possuir cadastro e ter realizado um pedido previamente</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>O sistema identifica o pedido e solicita as alterações ao cliente</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+1 – O cliente identifica o pedido que pretende alterar;<br/>
+2 – O sistema apresenta as informações do pedido;<br/>
+3 – O cliente preenche as alterações que necessita.
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td> <td></td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>
+1 – O usuário identifica o pedido que pretende alterar;<br/>
+2 – Preenche as alterações que necessita;<br/>
+3 – Caso não seja possível realizar a alteração, a solicitação é cancelada e o cliente é notificado.
+</td>
+</tr>
+
+
+</table>
+
+
+
+
 # UC-08 Confirmar Pedido 
 # UC-09 Cancelar Pedido 
+
+
+
+
 # UC-10 Realizar Pagamento 
 
 <table> 
 
 <tr>
-<td><b>Identificação</b></td> <td><b>UC – 10 Realizar Pagamento></td>
+<td><b>Identificação</b></td> <td><b>UC – 10 Realizar Pagamento</td>
 </tr>
 
 <tr>
@@ -166,8 +225,55 @@ O cliente deseja pagar pelos itens de aluguel:<br/>
 Há danos ou atraso na devolução do aluguel:<br/>
 1 - A empresa avaliará a gravidade da situação e disponibilizará o valor da multa a ser acertada;<br/>
 2 – O cliente confere a multa e realiza o pagamento;<br/>
-3 – A empresa confirma o pagamento e a devolução do aluguel
+3 – A empresa confirma o pagamento e a devolução do aluguel.
 </td>
+</tr>
+
+</table>
+
+
+
+
+# UC-11 Solicitar Doação 
+
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UC-11 Solicitar Doação</td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td>Cliente requisita uma doação</td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Cliente</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td>O cliente deve estar cadastrado para possuir acesso a esta função</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>O sistema disponibiliza a opção de doação</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+1 – O cliente solicita doação;<br/>
+2 – O sistema disponibiliza formulário de doação;<br/>
+3 – O cliente preenche os dados solicitados como condições, especificações e tipo de item.
+
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td> <td></td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td>Usuário cancela a solicitação e volta ao menu</td>
 </tr>
 
 
@@ -175,14 +281,62 @@ Há danos ou atraso na devolução do aluguel:<br/>
 
 
 
-# UC-11 Solicitar Doação 
+
 # UC-12 Escolher Método de Entrega do Item 
+
+<table> 
+
+<tr>
+<td><b>Identificação</b></td> <td><b>UC-12 – Escolher método de entrega do item</td>
+</tr>
+
+<tr>
+<td><b>Função</b></td> <td> O usuário escolhe o método de entrega do item que deseja doar </td>
+</tr>
+
+
+<tr>
+<td><b>Atores</b></td> <td>Cliente</td>
+</tr>
+
+<tr>
+<td><b>Pré-Condição</b></td> <td>O cliente deve ter realizado a solicitação prévia de doação do item, com a solicitação aprovada e possuir cadastrado</td>
+</tr>
+
+<tr>
+<td><b>Pós-Condição </b></td> <td>O sistema disponibiliza os métodos de entrega do item doado</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Principal</b></td> <td>
+O cliente deseja pagar pelos itens de aluguel:<br/>
+1 – O usuário escolhe a forma que deseja entregar o item;<br/>
+2 – Caso tenha escolhido que a instituição retire, selecionar o endereço, data e horário para retirada.
+
+</td>
+</tr>
+
+<tr>
+<td><b>Fluxo Alternativo</b></td> <td></td>
+</tr>
+
+<tr>
+<td><b>Fluxo de Exceção</b></td> <td> Usuário cancela a solicitação de doação </td>
+</tr>
+
+
+</table>
+
+
+
+
+
 # UC-13 Registrar os Pontos de Fidelidade do Cliente 
 
 <table> 
 
 <tr>
-<td><b>Identificação</b></td> <td><b>UC-13 Registrar os pontos de fidelidade do cliente></td>
+<td><b>Identificação</b></td> <td><b>UC-13 Registrar os pontos de fidelidade do cliente</td>
 </tr>
 
 <tr>
@@ -196,8 +350,8 @@ Há danos ou atraso na devolução do aluguel:<br/>
 
 <tr>
 <td><b>Pré-Condição</b></td> <td>
-1 - Cliente ser cadastrado no sistema<br/>
-2 - Cliente realizar com sucesso pelo menos uma doação
+1 - Cliente ser cadastrado no sistema;<br/>
+2 - Cliente realizar com sucesso pelo menos uma doação.
 </td>
 </tr>
 
@@ -233,12 +387,14 @@ Há danos ou atraso na devolução do aluguel:<br/>
 </table>
 
 
+
+
 # UC-14 Utilizar Pontos de Fidelidade
 
 <table> 
 
 <tr>
-<td><b>Identificação</b></td> <td><b>UC-14 Utilizar os pontos de fidelidade></td>
+<td><b>Identificação</b></td> <td><b>UC-14 Utilizar os pontos de fidelidade</td>
 </tr>
 
 <tr>
@@ -298,7 +454,7 @@ A empresa que o cliente deseja realizar o aluguel não aceita que descontos seja
 <table>
 
 <tr>
-<td><b>Identificação</b></td> <td><b>UC-15 Realizar avaliações></td>
+<td><b>Identificação</b></td> <td><b>UC-15 Realizar avaliações</td>
 </tr>
 
 <tr>
