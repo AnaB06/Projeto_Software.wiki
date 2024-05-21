@@ -169,7 +169,7 @@
 </tr>
 
 <tr>
-<td><b>Função</b></td> <td>Solicitação para alugar peças de roupa</td>
+<td><b>Função</b></td> <td>Solicitação para realizar o aluguel de algum item disponível</td>
 </tr>
 
 
@@ -182,40 +182,23 @@
 </tr>
 
 <tr>
-<td><b>Pós-Condição </b></td> <td>Mudança de tela para o menu de navegação</td>
+<td><b>Pós-Condição </b></td> <td>Mudança de tela para o menu de navegação de itens</td>
 </tr>
 
 <tr>
 <td><b>Fluxo Principal</b></td> <td>
-O cliente solicita o aluguel:<br/>
 1– O cliente solicita o aluguel;<br/>
 2– O Sistema apresenta o menu com as opções de aluguel;<br/>
-3 – O cliente escolhe o que deseja alugar;<br/>
-4 – O Sistema apresenta as opções de agendamento para a retirada do produto ou alterações no pedido de aluguel;<br/>
-5 – O cliente escolhe o dia e o horário disponível para a retirada;<br/>
-6 – O Sistema valida os dados e confirma o pedido de aluguel.
-
+3 – O cliente escolhe o que deseja alugar.
 </td>
 </tr>
 
 <tr>
-<td><b>Fluxo Alternativo</b></td> <td>
-O cliente solicita o aluguel, mas deseja alterar o pedido:
-1 – O cliente solicita o aluguel;<br/>
-2 –  O Sistema apresenta o menu com as opções de aluguel;<br/>
-3 – O cliente escolhe o que deseja alugar;<br/>
-4 - O Sistema apresenta as opções de agendamento para a retirada do produto ou alterações no pedido de aluguel;<br/>
-5 – O cliente escolhe alterar o pedido;<br/>
-6 – O sistema disponibiliza a alteração no pedido;<br/>
-7 – O cliente altera o pedido;<br/> 
-8 – O sistema confirma a alteração e apresenta opções de agendamento para a retirada do produto;<br/>
-9 - O cliente escolhe o dia e o horário disponível para a retirada;<br/>
-10 – O Sistema valida os dados e confirma o pedido de aluguel.
-</td>
+<td><b>Fluxo Alternativo</b></td> <td></td>
 </tr>
 
 <tr>
-<td><b>Fluxo de Exceção</b></td> <td>O cliente solicita o aluguel, mas não possui cadastro ainda</td>
+<td><b>Fluxo de Exceção</b></td> <td>O cliente solicita a ação de realizar aluguel, mas não possui cadastro ainda</td>
 </tr>
 
 
@@ -242,7 +225,7 @@ O cliente solicita o aluguel, mas deseja alterar o pedido:
 </tr>
 
 <tr>
-<td><b>Pré-Condição</b></td> <td>O usuário deve estar logado em sua conta no sistema e deve ter escolhido a opção de realizar aluguel na tela inicial</td>
+<td><b>Pré-Condição</b></td> <td>O usuário deve estar logado em sua conta no sistema e deve ter escolhido a opção de solicitar aluguel na tela inicial</td>
 </tr>
 
 <tr>
