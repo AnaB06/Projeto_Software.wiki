@@ -285,9 +285,7 @@ O cliente escolhe um produto que deseja alugar:<br/>
 1 – O cliente escolhe a opção de agendar a retirada do produto;<br/>
 2 – O sistema oferece as datas livres para a retirada;<br/>
 3 – O cliente escolhe a data desejada para retirar o aluguel da loja;<br/>
-4 – O Sistema confirma o agendamento e exibea tela de pagamento;<br/>
-5 – O cliente realiza o pagamento; <br/>
-6 – O Sistema confirma o pagamento.
+4 – O Sistema confirma o agendamento e exibe a tela de pagamento;<br/>
 </td>
 </tr>
 
